@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OSIS - Bersama Membangun Generasi Berprestasi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4b91e2",
+                        "secondary": "#1E3A5F",
+                        "accent": "#E6F3FF",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121820",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-secondary dark:text-white">OSIS SMA NEGERI</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#berita">Berita</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#program">Program</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#anggota">Anggota</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#galeri">Galeri</a>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-xl text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                    Login Admin
+                </button>
+</div>
+</div>
+</nav>
+<!-- SECTION 1 - HERO -->
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-40 bg-accent dark:bg-secondary/10 overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-white dark:bg-slate-800 text-primary text-sm font-bold border border-primary/20">
+                        OSIS SMA NEGERI 1 JAKARTA
+                    </span>
+<h1 class="text-5xl lg:text-6xl font-black text-secondary dark:text-white leading-[1.1]">
+                        Bersama Membangun <span class="text-primary">Generasi Berprestasi</span>
+</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
+                        Mewujudkan visi sekolah melalui kolaborasi dan inovasi siswa yang berkarakter, kreatif, dan siap menghadapi tantangan masa depan.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform">
+                            Jelajahi Program
+                        </button>
+<button class="bg-white dark:bg-slate-800 text-secondary dark:text-white px-8 py-4 rounded-xl font-bold text-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors">
+                            Bergabung
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="relative z-10 w-full aspect-square bg-white/30 dark:bg-white/5 backdrop-blur-sm rounded-full border-8 border-white dark:border-slate-800 overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Group of diverse high school students smiling together" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrms1rkZZp-WMWaaj8wWzjYNxXQVG8IkPh7aAEV3sh-fFmFwYqU8fbllbximtl2MlWjBwTkTo8g-b3FZkFSSEjO6g364X8lSiyKZXsbes9OS23pT6gE0QIIKcONnhmA-05wiC7ivxNI9CLqdFeFYOp_7hE2TyWi2lhdn-I9W8XJ9NF3XSETp1kOZ2Hv85HmY0sYN3hEEkvw9nCiXsVaSRc8_qGBumCxE5e_avYQ5BoBZ3p15M_atiOIvxsr69Og-j7oqDW0L5Dpl0"/>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -top-10 -right-10 size-40 bg-primary/20 rounded-full blur-3xl animate-pulse"></div>
+<div class="absolute -bottom-10 -left-10 size-60 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+</div>
+</div>
+<!-- Wave Effect -->
+<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+<svg class="relative block w-full h-[60px]" data-name="Layer 1" preserveaspectratio="none" viewbox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+<path class="fill-background-light dark:fill-background-dark" d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C41.39,37.31,168,103,321.39,56.44Z"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 2 - BERITA TERBARU -->
+<section class="py-24 bg-background-light dark:bg-background-dark" id="berita">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-12">
+<h2 class="text-3xl font-bold text-secondary dark:text-white inline-block relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-1/2 after:h-1 after:bg-primary">
+                    Berita &amp; Artikel Terbaru
+                </h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- News Card 1 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-shadow group">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Students participating in a classroom debate competition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnej94kwIYekoyCYwepef7sm28tUjvUBMgG4RG1cbODiLlKB6hebLJ6p9Nzg4PVYwZ6Vv7ajQbQZAy48c2mMNY7asn6b8JzjztWYUiRRMteUNCf_03DCc-daJIRTvG4RymHrGol7yF8mS4cNXspb3SBJWLI4kclFURN6z0KnZUD4qhAz6T7Oz5QgG9cGLZco1dpOlem2hdKXPh3-ii47psYEeaR0MKjhpHfwg8fKYt-xlZ2lW82A70lIviXrSYEery8dX-6kOcnUo"/>
+<span class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">
+                            12 Okt 2023
+                        </span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-secondary dark:text-white mb-3 group-hover:text-primary transition-colors">
+                            Lomba Debat Antar Kelas 2023
+                        </h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4 line-clamp-2">
+                            Ajang tahunan untuk mengasah kemampuan berpikir kritis dan public speaking siswa SMA Negeri 1.
+                        </p>
+<a class="inline-flex items-center text-primary font-bold text-sm group/btn" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined ml-1 text-base group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- News Card 2 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-shadow group">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Concert stage preparation with lighting equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARTRimterEMqYwsPc4bM_x4xV7WiFYji8RBSjQo2k0K5P4lBe1zkGKohlQtyEocpjbrFXa74Uxm31-VH5L4ZdHiHuu3Zv8f4rs_3NLITl5b1ZclMkTYV9odwcyesuZ9WzuK9Lz8B-whyo1oXlcQfIviHGZRzOTRiLyrQHb_794twcYDU_SVUhbxBig9agQV2uy9SEtyYBCQChq_rm7MJBL5X9RM4AyfCwD7quOaKLPmR7i9R7QT6E0-SKDVrwYO2ltzsiXGfo3JRQ"/>
+<span class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">
+                            10 Okt 2023
+                        </span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-secondary dark:text-white mb-3 group-hover:text-primary transition-colors">
+                            Persiapan Pentas Seni 2024
+                        </h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4 line-clamp-2">
+                            Rapat koordinasi panitia PENSI mulai digencarkan untuk menyambut perayaan ulang tahun sekolah.
+                        </p>
+<a class="inline-flex items-center text-primary font-bold text-sm group/btn" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined ml-1 text-base group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- News Card 3 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-shadow group">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional leadership workshop session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuwMAn1xBdN0hkShl6lr8Jvc_liYRbaftaKCH0rjK9W6BM6y6qU27yCWAh32AGCmttt2Rns4R-gBpxt5TLTTHGyTS6qfO5KQ0ASpAxWeo6IKFIpjM8MTs7jMaNXP5aI7rKCjSjd3OoKKH6_viVBaxbRzjaaE7NYCCA6CROvG6UU2kczenNGrG6_6AuwdCVZ-4clau_JjG4Xc401QWm2TdPpAEfePLp_ihrYuvp8rT_flBOqnLRq2cwbIILYzjSeWkk95rQXMXTlwo"/>
+<span class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">
+                            05 Okt 2023
+                        </span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-secondary dark:text-white mb-3 group-hover:text-primary transition-colors">
+                            Workshop Kepemimpinan Siswa
+                        </h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4 line-clamp-2">
+                            Membangun karakter pemimpin masa depan melalui pelatihan manajemen organisasi dan komunikasi.
+                        </p>
+<a class="inline-flex items-center text-primary font-bold text-sm group/btn" href="#">
+                            Baca Selengkapnya
+                            <span class="material-symbols-outlined ml-1 text-base group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3 - PROGRAM KERJA UNGGULAN -->
+<section class="py-24 bg-accent dark:bg-slate-900/50" id="program">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black text-secondary dark:text-white mb-4">Program Kerja Unggulan</h2>
+<p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                    Inisiatif strategis OSIS untuk mendukung pengembangan akademik dan kreativitas seluruh siswa.
+                </p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Program 1 -->
+<div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col h-full">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-primary/10 text-primary rounded-2xl">
+<span class="material-symbols-outlined text-3xl">volunteer_activism</span>
+</div>
+<span class="px-4 py-1 rounded-full bg-green-100 text-green-600 text-xs font-bold uppercase tracking-wider">
+                                Berlangsung
+                            </span>
+</div>
+<h3 class="text-2xl font-bold text-secondary dark:text-white mb-2">Gerakan Literasi Sekolah</h3>
+<p class="text-slate-500 dark:text-slate-400 mb-6">Program donasi buku dan pembentukan klub baca mingguan untuk meningkatkan minat baca siswa.</p>
+<div class="mt-auto space-y-4">
+<div class="flex items-center gap-4 text-sm text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+                                    Setiap Jumat
+                                </div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-lg">location_on</span>
+                                    Perpustakaan
+                                </div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-slate-400">
+<span>Progress Donasi</span>
+<span>75%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-700 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Program 2 -->
+<div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col h-full">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-primary/10 text-primary rounded-2xl">
+<span class="material-symbols-outlined text-3xl">sports_esports</span>
+</div>
+<span class="px-4 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-400 text-xs font-bold uppercase tracking-wider">
+                                Selesai
+                            </span>
+</div>
+<h3 class="text-2xl font-bold text-secondary dark:text-white mb-2">E-Sport Competition</h3>
+<p class="text-slate-500 dark:text-slate-400 mb-6">Turnamen game kompetitif antar kelas sebagai sarana sportivitas dan kerjasama tim dalam teknologi.</p>
+<div class="mt-auto space-y-4">
+<div class="flex items-center gap-4 text-sm text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+                                    Sep 2023
+                                </div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-lg">location_on</span>
+                                    Aula Utama
+                                </div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-slate-400">
+<span>Status</span>
+<span>Tuntas</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-700 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4 - ANGGOTA OSIS (PENGURUS INTI) -->
+<section class="py-24 bg-background-light dark:bg-background-dark" id="anggota">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black text-secondary dark:text-white mb-4">Pengurus OSIS</h2>
+<p class="text-slate-600 dark:text-slate-400">Mengenal lebih dekat wajah-wajah di balik kegiatan sekolah.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<!-- Member 1 -->
+<div class="flex flex-col items-center text-center group">
+<div class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white dark:border-slate-800 shadow-xl group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Profile photo of the OSIS chairman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA89eYSM5zfzEve5cupxOMuOLJ3Cc2hDcAKZDRnRQyMUANvtO79ebhcPWWy0Yif1AZDtO1qwAlDnnwRGEIY5Dp3Oq_bc5vN-3jwdArK6ToGiC7pWFFZHtKs02uIweMG4LZNqNCiQbRA_VRuPdsZR84nNpd5ddwmEgeJBDBEEbF7AgNzC5vHnV15seOf5bB7RIb0EcY9E8svjsI2a5E_fFacMzcx4sYemVOqTnpPX4q6TSTanMvIpuTWJ8xf5l03OJugQzBoP5lOG00"/>
+</div>
+<h4 class="text-lg font-bold text-secondary dark:text-white">Raditya Pratama</h4>
+<p class="text-primary font-semibold text-sm mb-1 uppercase tracking-tight">Ketua Umum</p>
+<p class="text-slate-400 text-xs mb-4">Kelas XI MIPA 1</p>
+<div class="flex gap-3">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="flex flex-col items-center text-center group">
+<div class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white dark:border-slate-800 shadow-xl group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Profile photo of the OSIS vice chairwoman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADN_g-JXsm9w96BfKIBJVEfshNK4fvmKbW5wtP-kD9-83UL4jKgaL_1NI2Sugjtpd1NjmE0CcA7C_eJz7Frq1g7C0rsbIMPOz2rQzGJ97M-_EAuzG8JBEImYgtOunhXDgtSaNp-g_Hp98o0gsr0HW4SPKSKRtsWVKcS5DGAPZOeJ9KiMu7ypYQpxYVYekC1IUwIxwyq3GEp7SRs2LfoV4vCWc9LWEUCvioscViJcMKbI5BBP-6WLFdsq5V3zGAMziwWKEPfhOGzAw"/>
+</div>
+<h4 class="text-lg font-bold text-secondary dark:text-white">Siska Amelia</h4>
+<p class="text-primary font-semibold text-sm mb-1 uppercase tracking-tight">Wakil Ketua</p>
+<p class="text-slate-400 text-xs mb-4">Kelas XI IPS 2</p>
+<div class="flex gap-3">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<!-- Member 3 -->
+<div class="flex flex-col items-center text-center group">
+<div class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white dark:border-slate-800 shadow-xl group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Profile photo of the OSIS secretary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLvF0HxncUigjCuCcuLa7qOAyF9GH6lVwbRPAWohOwbCL7vqHi-ywTe02NsjSedO817-KgaduiS5q0Acaqs01dTYu96XklcRTqMwJa8lIXt9OOMxyRs6OsAkRjwNl2eaRw99B9j3-gLiPmTMa-fV9s_kUbcSaQYMhRGn1rlkEoLMSSz439XzczcOHoftRYNP9-6S9F45wO4Bx4crpPj6nVzJ0rj_pz73eTI4uxtpzy5BHvFFdW7SvIZFbl2LX3_umtOZBOmS8M7Gw"/>
+</div>
+<h4 class="text-lg font-bold text-secondary dark:text-white">Budi Santoso</h4>
+<p class="text-primary font-semibold text-sm mb-1 uppercase tracking-tight">Sekretaris Umum</p>
+<p class="text-slate-400 text-xs mb-4">Kelas X MIPA 4</p>
+<div class="flex gap-3">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<!-- Member 4 -->
+<div class="flex flex-col items-center text-center group">
+<div class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white dark:border-slate-800 shadow-xl group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Profile photo of the OSIS treasurer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDHy_GAINBMJr2HY3EuViZj-wGjynOFBpOjvqJMNl4p5ZMNBvE_r4-GA8h4nScLIxkuflQI2RG2fKEdOAJYGcQqbu47RT-IH_2wrcKu6CiPC0OIiQFE41gPMw-R00Qr-b8mATXtRFJwAaU9gF7QK1CkfdmDJIGXi2yY9QFTeCgtvYrXruZhPfg7C0CQJpKD7V8FOb_bBq5N_s7ogwJxKgVaqTgH_UnFfGsFNkJ2kECE9MKXQZoIcg7XNpXcVKtKh8tz5gN66DKNHM"/>
+</div>
+<h4 class="text-lg font-bold text-secondary dark:text-white">Maya Indah</h4>
+<p class="text-primary font-semibold text-sm mb-1 uppercase tracking-tight">Bendahara Umum</p>
+<p class="text-slate-400 text-xs mb-4">Kelas XI MIPA 2</p>
+<div class="flex gap-3">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5 - GALERI MEDIA -->
+<section class="py-24 bg-accent dark:bg-slate-900/50" id="galeri">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-black text-secondary dark:text-white mb-6">Dokumentasi Kegiatan</h2>
+<div class="flex flex-wrap justify-center gap-3">
+<button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold">Semua</button>
+<button class="bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-6 py-2 rounded-full text-sm font-bold border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">Foto</button>
+<button class="bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-6 py-2 rounded-full text-sm font-bold border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">Video</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="col-span-2 row-span-2 rounded-3xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Large photo of a school festival with many students" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7TKW4K80jyeOaAcLjZ3BMzy7YRF8v3ML40CaRjkO4RdOdyDiedbzOw_1ZbtopUwurn95hcemOODdaJa1shrd2xnN7gIZsh1gpNE87BZikL4XsAqKGOGc3nwOXOWSonXgcmy78GWTVhARX0w9Rua5TeOw5ob-hU9wTarCpAzz7E531UNvSNNi-QD8PNSmW7WRE0xzRUz0W0Uuhb3ew1ri3QQrVYa39bapcpfKuptDCD-6G3qFlo65VjUI14u_FrAS4BMqQ-IbqKeM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-bold">Puncak Festival Budaya 2023</p>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Students studying together in a library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_qr1VKakSDKXj010GBwZ_O4JH848ttT8vuwTL1gSMHZpNVmgCshHtRsAR9aa1sHRVF39rnasyIh5batyO8n5_CyOcBfJf95weuQX9Dwvlzcz44K2fOgThFOizYD264afFA2i7ufgGVQLbgsfxOPe5WPaEhMJBT5dEkupqzs2IURFeSHMxyHYtxblNpuzbiGgiFo-6uc2g-8KIEY0U_FZ72VT2IhbgCJ-7rpWbl4Y2FfeJfo3SPBZX17eldwHzORd8mZ8-0v8cVpA"/>
+</div>
+<div class="rounded-3xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Action shot of a basketball match in the school court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8KiwtWwrwM7oiQUsvGEvRv-Cq2NsMA3z-eaDKtJtoFKJL6UStuRTqrFut-uVQq8tCHfLq4DNmUum4uaQVozm9eJIAuX7I_w46Dk1uz2TRXVYVoPnpo1z4-U-JgHS1s-_aFefbHDe5CHbyPa1_xteRozUI3b1MpDtaQLyXjxVPnZS44E3v5YxFDLM0jmszVig_kVkfGUHIxtc5raOrMEtduZnkqdcCGUCq0KsD8MCrK7aPTaqm24PY2od1Vok8NVs9MfQUYSDnumc"/>
+</div>
+<div class="col-span-2 rounded-3xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Wide shot of the school auditorium during a seminar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcmcxhVbXoxdRdZ8YLcycqiJUr3Mlvp6SI6Lja4mUR_ocxxhWerxeeAAY_bpIXy_UC15f3Rcczhy9JHJjlySEtychWlGsTYDyAwEf0gkq6z3lu6yZjFB_lBc35mJs4n7PSzVyMV6z3LytvHi95tn4KMoESjc8AAl4FuPlOEBcJJubcGip1pMncU5zgMWHG5CQ_NJOUhyOiPee7fZYykQ1rwwsLXO_MNgacKtU9oyjOGFj8n2gyDvEmpRKDXc91-ufZ5_02uLEXJ4"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6 - FOOTER -->
+<footer class="bg-secondary dark:bg-slate-950 text-white pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-12 mb-16">
+<!-- Col 1: Logo & Socmed -->
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="text-xl font-bold tracking-tight">OSIS SMA NEGERI</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        Wadah kreativitas, aspirasi, dan kolaborasi bagi seluruh siswa untuk mewujudkan masa depan yang gemilang.
+                    </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">camera</span>
+</a>
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">play_circle</span>
+</a>
+</div>
+</div>
+<!-- Col 2: Quick Links -->
+<div>
+<h5 class="text-lg font-bold mb-6">Quick Links</h5>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="#berita">Berita Terkini</a></li>
+<li><a class="hover:text-primary transition-colors" href="#program">Program Kerja</a></li>
+<li><a class="hover:text-primary transition-colors" href="#anggota">Struktur Organisasi</a></li>
+<li><a class="hover:text-primary transition-colors" href="#galeri">Galeri Dokumentasi</a></li>
+</ul>
+</div>
+<!-- Col 3: Contact Info -->
+<div>
+<h5 class="text-lg font-bold mb-6">Kontak Kami</h5>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                            Jl. Pendidikan No. 123, Jakarta Selatan
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+                            osis@smanegeri.sch.id
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">call</span>
+                            (021) 555-0123
+                        </li>
+</ul>
+</div>
+<!-- Col 4: Newsletter -->
+<div>
+<h5 class="text-lg font-bold mb-6">Newsletter</h5>
+<p class="text-slate-400 text-sm mb-4">Dapatkan update terbaru seputar kegiatan OSIS.</p>
+<form class="space-y-3">
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-primary" placeholder="Email Anda" type="email"/>
+<button class="w-full bg-primary text-white font-bold py-2.5 rounded-xl text-sm hover:bg-primary/90 transition-colors">
+                            Berlangganan
+                        </button>
+</form>
+</div>
+</div>
+<div class="pt-10 border-t border-white/10 text-center text-slate-500 text-xs">
+                © 2023 OSIS SMA Negeri 1 Jakarta. Hak Cipta Dilindungi Undang-Undang.
+            </div>
+</div>
+</footer>
+</body></html>

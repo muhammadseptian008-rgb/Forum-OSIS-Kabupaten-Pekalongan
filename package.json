@@ -1,0 +1,14 @@
+{
+  "name": "forum-osis-kab-pekalongan",
+  "private": true,
+  "description": "Website profil dan panel admin Forum OSIS Kabupaten Pekalongan",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "lint": "npm --prefix frontend run lint"
+  }
+}
